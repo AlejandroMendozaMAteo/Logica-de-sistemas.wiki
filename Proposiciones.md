@@ -1,10 +1,10 @@
-# Que es una proposición Lógica 
+##  Que es una proposición Lógica 
 
 En el lenguaje científico, se define como proposición a una sentencia o enunciado que puede ser verdadero o falso, generalmente son de carácter enunciativo.
 
  Una proposición o enunciado es una oración que puede ser falsa o verdadera, pero no ambas a la vez. La proposición se considera un elemento fundamental de la Lógica Matemática.
 
- # Una proposición se compone de los siguientes factores:
+ ## Una proposición se compone de los siguientes factores:
 
 ### Premisas 
  Se le llama premisa a todas y cada una de las proposiciones de un razonamiento que dan la consecuencia o conclusión de dicho razonamiento. Las premisas se definen como expresiones lingüísticas que afirman o niegan algo y pueden ser verdaderas o falsas.
@@ -29,7 +29,7 @@ El enunciado d es una expresión que su conclusión puede ser verdadero o falso,
 
 El enunciado e no cumple como las características para ser un enunciado que pueda tomar los valores de verdadero o falso ya que este es un saludo.
 
-# Clasificación de las Proposiciones 
+##  Clasificación de las Proposiciones 
 
 ## Proposiciones Simples y Compuestas
 En la lógica se distinguen  dos tipos de proposiciones:

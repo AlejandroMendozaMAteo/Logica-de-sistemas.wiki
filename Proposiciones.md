@@ -1,8 +1,8 @@
 # En el lenguaje científico, se define como proposición a una sentencia o enunciado que puede ser verdadero o falso, generalmente son de carácter enunciativo.
 
-Una proposición o enunciado es una oración que puede ser falsa o verdadera, pero no ambas a la vez. La proposición se considera un elemento fundamental de la Lógica Matemática.
+# Una proposición o enunciado es una oración que puede ser falsa o verdadera, pero no ambas a la vez. La proposición se considera un elemento fundamental de la Lógica Matemática.
 
-Una proposición se compone de los siguientes factores:
+# Una proposición se compone de los siguientes factores:
 
 Premisas – Se le llama premisa a todas y cada una de las proposiciones de un razonamiento que dan la consecuencia o conclusión de dicho razonamiento. Las premisas se definen como expresiones lingüísticas que afirman o niegan algo y pueden ser verdaderas o falsas.
 

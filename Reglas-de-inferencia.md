@@ -4,7 +4,7 @@ Un argumento, por ejemplo es una inferencia, donde las premisas son los datos o 
 
 Una inferencia puede ser: Inductiva, deductiva, transductiva y abductiva.
 
-# Inductiva (de lo particular a lo general) 
+## Inductiva (de lo particular a lo general) 
 
 ### Ejemplo
 
@@ -19,14 +19,14 @@ La inferencia deductiva es la única aceptada como válida en matemáticas y com
 
 se sabe que siempre que llueve hay nubes, concluimos que el día de hoy que está lloviendo hay nubes.
 
-# Transductiva (de particular a particular o de general a general)
+##  Transductiva (de particular a particular o de general a general)
 
 ### Ejemplo
 
 Un maestro que llega tarde durante los primeros días y concluimos que el lunes siguiente también llegará tarde
 sería de particular a particular
 
-# Abductiva 
+##  Abductiva 
 es semejante a la deductiva, también utiliza la estrategia de analizar todas las posibilidades, pero en este caso hay varios casos que se pueden presentar. 
 
 ### Ejemplo

@@ -79,4 +79,7 @@ En la vida cotidiana utilizamos proposiciones compuestas en las que utilizamos p
 
         Aprenderé Lógica si y solo si estudio mucho 🡪 w ⬄ y
 
-                                                        [Propocisiones](https://www.youtube.com/watch?v=DHu2lcxOvyg)
+                                                        (https://www.youtube.com/watch?v=DHu2lcxOvyg)
+
+
+
